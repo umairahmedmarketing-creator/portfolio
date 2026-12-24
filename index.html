@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Umair Ahmed — Senior Product Marketing Manager</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Umair Ahmed. Senior Product Marketing Manager at eSentire with 7+ years in technical B2B SaaS and cybersecurity. Portfolio positioning, CTEM, AI SecOps, product launches, and AI-assisted product marketing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#E9EAE2;
+    --panel:#DEE0D5;
+    --line:#C4C7B9;
+    --ink:#20241F;
+    --muted:#5B6056;
+    --red:#8E332B;
+    --teal:#25514F;
+    --maxw:880px;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Public Sans',system-ui,sans-serif;
+    line-height:1.55;
+  }
+  h1,h2,h3{margin:0; font-family:'Public Sans',sans-serif;}
+  a{color:inherit;}
+  .mono{font-family:'IBM Plex Mono',monospace;}
+  ::selection{background:var(--ink); color:var(--paper);}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--ink); outline-offset:3px;}
+
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+
+  /* top bar */
+  .topbar{position:sticky; top:0; z-index:20; background:var(--paper); border-bottom:1px solid var(--line);}
+  .topbar .wrap{display:flex; align-items:center; justify-content:space-between; height:52px;}
+  .brand{font-family:'IBM Plex Mono',monospace; font-size:12.5px; letter-spacing:0.03em; color:var(--muted);}
+  .brand strong{color:var(--ink);}
+  .nav{display:flex; gap:20px; font-family:'IBM Plex Mono',monospace; font-size:12.5px;}
+  .nav a{color:var(--muted); text-decoration:none;}
+  .nav a:hover{color:var(--ink); text-decoration:underline;}
+  @media (max-width:640px){ .nav{display:none;} }
+
+  /* hero */
+  .hero{padding:56px 0 40px;}
+  .hero-grid{display:grid; grid-template-columns:1fr 180px; gap:32px; align-items:start;}
+  @media (max-width:680px){ .hero-grid{grid-template-columns:1fr;} .headshot{order:-1; margin-bottom:8px;} }
+
+  .headshot{width:180px; height:220px; border:1px solid var(--line); background:var(--panel); overflow:hidden; flex-shrink:0; position:relative;}
+  .headshot img{width:100%; height:100%; object-fit:cover; display:block;}
+  .headshot-fallback{display:none; position:absolute; inset:0; align-items:center; justify-content:center; text-align:center; font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--muted); padding:12px; line-height:1.5;}
+
+  .hero h1{font-size:clamp(34px,6vw,52px); font-weight:800; letter-spacing:-0.01em;}
+  .hero .role{margin-top:8px; font-size:clamp(15px,2vw,18px); color:var(--teal); font-weight:600;}
+  .hero .pitch{margin-top:18px; max-width:560px; font-size:16px; color:var(--muted);}
+  .hero .pitch strong{color:var(--ink);}
+
+  .contact-row{display:flex; flex-wrap:wrap; gap:16px; margin-top:22px; font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--muted);}
+  .contact-row a{text-decoration:underline; text-decoration-color:var(--line);}
+  .contact-row a:hover{color:var(--ink); text-decoration-color:var(--ink);}
+
+  .cta-row{display:flex; flex-wrap:wrap; gap:10px; margin-top:26px;}
+  .btn{
+    font-family:'IBM Plex Mono',monospace; font-size:12.5px; font-weight:600;
+    padding:11px 18px; text-decoration:none; border:1.5px solid var(--ink);
+  }
+  .btn-primary{background:var(--ink); color:var(--paper);}
+  .btn-primary:hover{background:var(--teal); border-color:var(--teal);}
+  .btn-ghost{color:var(--ink);}
+  .btn-ghost:hover{background:var(--ink); color:var(--paper);}
+
+  .companies{margin-top:30px; padding-top:18px; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; align-items:center; gap:12px;}
+  .companies-label{font-family:'IBM Plex Mono',monospace; font-size:11px; text-transform:uppercase; letter-spacing:0.06em; color:var(--muted);}
+  .company-name{font-family:'IBM Plex Mono',monospace; font-size:13.5px; font-weight:700; letter-spacing:0.02em; color:var(--ink);}
+  .company-badge{display:inline-flex; align-items:center; background:var(--ink); border:1px solid var(--ink); padding:8px 14px; transition:opacity .15s;}
+  .company-badge:hover{opacity:0.82;}
+  .company-badge img{display:block; height:16px; width:auto;}
+  .company-badge-text{color:var(--paper); font-family:'IBM Plex Mono',monospace; font-size:13.5px; font-weight:700; text-decoration:none;}
+
+  /* sections */
+  section.block{padding:64px 0;}
+  .eyebrow{font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:var(--teal);}
+  .block h2{font-size:clamp(22px,3.4vw,28px); margin-top:8px; font-weight:800;}
+  .block .lede{color:var(--muted); margin-top:8px; max-width:560px; font-size:14.5px;}
+
+  /* about */
+  .about-body{margin-top:28px; max-width:620px; display:flex; flex-direction:column; gap:16px; font-size:15.5px; color:var(--ink);}
+  .about-body strong{color:var(--ink);}
+
+  /* timeline */
+  .timeline{margin-top:36px; display:flex; flex-direction:column; gap:28px;}
+  .entry{display:grid; grid-template-columns:150px 1fr; gap:22px;}
+  @media (max-width:640px){ .entry{grid-template-columns:1fr; gap:6px;} }
+  .entry .when{font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--muted); padding-top:2px;}
+  .entry .card{background:var(--panel); border:1px solid var(--line); padding:18px 20px;}
+  .entry .role-title{font-size:16.5px; font-weight:700; color:var(--ink);}
+  .entry .role-title span{color:var(--teal); font-weight:600;}
+  .entry ul{margin:12px 0 0; padding-left:18px; color:var(--muted); font-size:14px;}
+  .entry li{margin-bottom:7px;}
+  .entry li::marker{color:var(--red);}
+
+  /* selected work */
+  .work-list{margin-top:36px; display:flex; flex-direction:column; gap:20px;}
+  .work-card{border:1px solid var(--line); background:var(--panel); padding:22px 24px;}
+  .work-card h3{font-size:17px; font-weight:700;}
+  .work-card .work-role{margin-top:4px; font-size:12px; color:var(--muted);}
+  .work-card p{margin:12px 0 0; font-size:14.5px; color:var(--ink);}
+  .work-card .work-impact{color:var(--muted);}
+  .work-card .work-impact strong{color:var(--red); font-family:'IBM Plex Mono',monospace;}
+  .work-card a{color:var(--teal); text-decoration:underline; font-weight:600; font-family:'IBM Plex Mono',monospace; font-size:13.5px;}
+  .work-card a:hover{color:var(--red);}
+  .work-card .work-subhead{margin-top:18px; font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:var(--teal); font-weight:700;}
+  .work-card .work-subhead:first-of-type{margin-top:14px;}
+  .work-card-teaser{border-style:dashed;}
+  .work-card-teaser h3{font-size:15.5px;}
+
+  .subsection-label{margin-top:44px; padding-top:24px; border-top:1px solid var(--line); font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:var(--muted);}
+  .speaking-list{margin-top:16px; display:flex; flex-direction:column; gap:14px;}
+  .speaking-card{border:1px solid var(--line); background:var(--paper); padding:16px 20px;}
+  .speaking-card h4{font-size:15px; font-weight:700; margin:0;}
+  .speaking-card .speaking-role{margin-top:4px; font-size:12px; color:var(--muted);}
+  .speaking-card p{margin:8px 0 0; font-size:13.5px; color:var(--muted);}
+  .speaking-card a{color:var(--teal); text-decoration:underline; font-weight:600; font-family:'IBM Plex Mono',monospace; font-size:13px;}
+  .speaking-card a:hover{color:var(--red);}
+
+  /* capability matrix */
+  .matrix{margin-top:36px; display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line);}
+  @media (max-width:680px){ .matrix{grid-template-columns:1fr;} }
+  .matrix-group{background:var(--paper); padding:18px 20px;}
+  .matrix-group h3{font-size:12px; font-family:'IBM Plex Mono',monospace; color:var(--muted); letter-spacing:0.06em; text-transform:uppercase; font-weight:600;}
+  .chip-row{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px;}
+  .chip{font-size:12.5px; padding:5px 10px; border:1px solid var(--line); color:var(--ink);}
+
+  /* footer */
+  footer{border-top:1px solid var(--line); padding:56px 0 40px; background:var(--panel);}
+  footer h2{font-size:clamp(22px,4vw,30px); font-weight:800;}
+  footer .lede{color:var(--muted); margin-top:10px; max-width:500px; font-size:14.5px;}
+  .foot-links{display:flex; flex-wrap:wrap; gap:20px; margin-top:26px; font-family:'IBM Plex Mono',monospace; font-size:13px;}
+  .foot-links a{text-decoration:underline; text-decoration-color:var(--line); color:var(--ink);}
+  .foot-links a:hover{text-decoration-color:var(--ink);}
+  .fine{margin-top:36px; color:var(--muted); font-size:12px; font-family:'IBM Plex Mono',monospace;}
+
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="brand"><strong>UMAIR AHMED</strong> / candidate brief</div>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">Work</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#engage">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<header class="hero wrap">
+  <div class="hero-grid">
+    <div>
+      <h1>Umair Ahmed</h1>
+      <div class="role">Senior Product Marketing Manager at eSentire</div>
+      <p class="pitch">
+        I’m a product marketer with <strong>7+ years</strong> of experience bringing technical B2B SaaS products to market. At eSentire, I own portfolio GTM across Preempt, Detect and Respond. I get close to customers, connect complex security capabilities into a clear market story, and turn that into positioning, launches, and enablement.
+      </p>
+
+      <div class="contact-row">
+        <a href="mailto:Umairahmed.marketing@gmail.com">Umairahmed.marketing@gmail.com</a>
+        <span>(226)-337-6337</span>
+                <a href="https://www.linkedin.com/in/umairmarketing/" target="_blank" rel="noopener">linkedin.com/in/umairmarketing</a>
+                <span>Waterloo, ON, Canada</span>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#work">Explore my work</a>
+        <a class="btn btn-ghost" href="mailto:Umairahmed.marketing@gmail.com">Email me</a>
+                        <a class="btn btn-ghost" href="https://www.linkedin.com/in/umairmarketing/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="headshot">
+      <img src="headshot.jpg" alt="Umair Ahmed"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <div class="headshot-fallback">UA</div>
+    </div>
+  </div>
+
+  <div class="companies">
+    <span class="companies-label">Experience across</span>
+    <a class="company-badge company-badge-text" href="https://www.esentire.com" target="_blank" rel="noopener">eSentire</a>
+    <a class="company-badge" href="https://www.vidyard.com" target="_blank" rel="noopener"><img src="logos/vidyard.png" alt="Vidyard"></a>
+    <a class="company-badge" href="https://www.netsweeper.com" target="_blank" rel="noopener"><img src="logos/netsweeper.png" alt="Netsweeper"></a>
+    <a class="company-badge" href="https://www.acronis.com" target="_blank" rel="noopener"><img src="logos/acronis.svg" alt="Acronis"></a>
+  </div>
+</header>
+
+
+<section class="block wrap" id="about">
+  <div class="eyebrow">01 / About</div>
+  <h2>A quick introduction</h2>
+  <div class="about-body">
+        <p>I started college in computer engineering because I loved technology. It didn't take long to realize that while I enjoyed understanding how things worked, I didn't want to spend my career designing circuits.</p>
+        <p>So I made what felt like a big decision at the time: I dropped out of engineering, switched into business marketing, and never looked back.</p>
+        <p>Studying in Kitchener meant I was surrounded by startups, tech companies, and people building interesting products. Somewhere between lectures and co-op interviews, I discovered product marketing. What clicked for me was that I could stay close to the technology without having to be the person building it.</p>
+        <p>Seven years later, that's still what I enjoy about the job. I like talking to customers, understanding what they actually care about, digging into why one product wins over another, and turning all of that into positioning and messaging that makes sense.</p>
+        <p>My career has taken me across B2B SaaS, enterprise software, and cybersecurity, with very different customers and go-to-market motions along the way. The common thread has stayed the same: take something complicated, understand the customer behind it, and figure out the clearest way to bring it to market.</p>
+        <p>Today, I’m building the story around continuous threat exposure management and AI-powered security operations at eSentire. I also use AI in my own PMM workflows to speed up delivery and build prototypes and proofs of concept, so I can get ideas in front of people sooner.</p>
+        <p>I'm based in Ontario, Canada, and enjoy working on technical products that solve real problems.</p>
+  </div>
+</section>
+
+<section class="block wrap" id="experience">
+  <div class="eyebrow">02 / Engagement history</div>
+  <h2>Where the work happened</h2>
+  <p class="lede">Four companies. Very different buyers and go-to-market motions. The common thread: stay close to the customer, figure out what matters, and turn that into positioning and GTM teams can actually use.</p>
+
+  <div class="timeline">
+    <div class="entry">
+      <div class="when">Sep 2026 — Present</div>
+      <div class="card">
+        <div class="role-title">Senior Product Marketing Manager <span>· eSentire</span></div>
+        <ul>
+          <li>Own portfolio GTM across Preempt, Detect and Respond, connecting threat exposure management, detection, investigation, and response.</li>
+          <li>Lead portfolio positioning and the AI SecOps narrative, translating AI-powered security operations into differentiated customer value.</li>
+          <li>Build the Continuous Threat Exposure Management (CTEM) story across the portfolio and enable Sales and GTM teams on the category and CTEM loop.</li>
+          <li>Lead GTM initiatives for vulnerability scanning, threat exposure management, email security, patch management, and AI-led penetration testing.</li>
+          <li>Partner with Product and Technical Account Management to develop targeted sales plays, including trial-led expansion for patch management.</li>
+          <li>Integrate AI into PMM workflows to accelerate GTM asset delivery, rapidly prototype ideas, and build proofs of concept (POCs).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Aug 2023 — Aug 2026</div>
+      <div class="card">
+        <div class="role-title">Senior Product Marketing Manager <span>· Acronis</span></div>
+        <ul>
+          <li>Owned global GTM strategy for a portfolio of security products across MSP, mid-market, and enterprise segments.</li>
+          <li>Led launches from positioning and messaging through pricing, packaging, enablement, and cross-functional execution.</li>
+          <li>Surpassed 100% of post-launch revenue targets for XDR and Security Awareness Training.</li>
+          <li>Led competitive intelligence across the security portfolio, creating 50+ battlecards and talk tracks used by Sales.</li>
+          <li>Worked closely with Product, Sales, customers, and partners to turn market feedback into sharper positioning and GTM decisions.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Dec 2021 — Mar 2023</div>
+      <div class="card">
+        <div class="role-title">Product Marketing Manager <span>· Vidyard</span></div>
+        <ul>
+          <li>Led GTM for three product launches in 13 months across Vidyard's product-led growth motion.</li>
+          <li>Built a competitive intelligence program across Sales, Product, Customer Success, and Pre-Sales that contributed to a minimum 20% closed-won rate each quarter.</li>
+          <li>Used customer and market insights to turn feature-heavy product stories into clearer value for B2B sales teams.</li>
+          <li>Reworked homepage messaging and tested it through A/B experiments, increasing website conversion by 15%.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Jan 2020 — Aug 2021</div>
+      <div class="card">
+        <div class="role-title">Product Marketing Specialist <span>· Netsweeper</span></div>
+        <ul>
+          <li>Built the product marketing function from the ground up, including launch processes, sales enablement, messaging, and competitive intelligence.</li>
+          <li>Developed GTM strategy for telecom and government customers with long, technical buying cycles.</li>
+          <li>Worked across Sales and Product to turn complex technology into messaging buyers could understand and sellers could use.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block wrap" id="work">
+  <div class="eyebrow">03 / Selected work</div>
+  <h2>A closer look</h2>
+  <p class="lede">A few examples of how I approach product marketing, from finding the customer problem to deciding how we take it to market.</p>
+
+  <div class="work-list">
+    <div class="work-card">
+      <h3>Acronis Compliance Navigator</h3>
+      <p class="work-role mono">Acronis · Positioning, customer insight &amp; GTM</p>
+
+      <p class="work-subhead">The customer signal</p>
+      <p>A pattern kept coming up in conversations with customers, prospects, partners, and the field: people understood what individual Acronis products did, but struggled to connect those capabilities to the compliance frameworks they were responsible for. The question was usually some version of: "how does Acronis actually help me with the requirements I need to meet?"</p>
+
+      <p class="work-subhead">The insight</p>
+      <p>We had plenty of product capabilities and plenty of compliance content. What was missing was the layer connecting the two. Rather than asking customers to start with an Acronis product, I wanted to start where they were already starting: their industry, geography, and compliance obligations.</p>
+
+      <p class="work-subhead">The approach</p>
+      <p>I developed an initial hypothesis and proof of concept for what became the Acronis Compliance Navigator, then used it to get leadership buy-in and the resources to bring the idea to life. From there, I led a cross-functional team across Design, SEO, Product Marketing, Content, Campaigns, Sales Engineering, Compliance, and Web.</p>
+      <p>The result was an interactive experience that lets users filter by industry, country, and compliance framework, then connect individual requirements to CIS Controls and relevant Acronis capabilities. I also worked with the Center for Internet Security on the control-mapping approach and partnered with internal technical teams to validate how our capabilities mapped back to those controls.</p>
+
+      <p class="work-subhead">Taking it to market</p>
+      <p>The Navigator was built as a growth marketing initiative, not just a content asset. I shaped the positioning and GTM strategy, worked with SEO and campaign teams on acquisition, built sales enablement, and introduced it through webinars and partner conversations. As regional teams and customers began requesting additional frameworks, we used that feedback to prioritize what we added next.</p>
+
+      <p class="work-subhead">The result</p>
+      <p class="work-impact">The Navigator grew to cover major frameworks across North America, Europe, the UK, India, Singapore, and Australia. Early traffic showed that roughly two-thirds of visitors were new to Acronis, with engagement around twice the broader site average. More importantly, it gave Sales and partners a much simpler way to answer a question they were already hearing from customers.</p>
+
+      <p><a href="https://www.acronis.com/en/compliance/" target="_blank" rel="noopener">View it live →</a></p>
+    </div>
+
+    <div class="work-card work-card-teaser">
+      <h3>Vidyard: Homepage Messaging &amp; Conversion Lift</h3>
+      <p class="work-role mono">Vidyard · Messaging &amp; experimentation — full case study coming soon</p>
+      <p>Reworked Vidyard's homepage messaging and tested it through A/B experiments, lifting website conversion by 15%. Full write-up on the customer insight and testing process coming soon.</p>
+    </div>
+
+    <div class="work-card work-card-teaser">
+      <h3>Acronis: XDR &amp; Security Awareness Training Launch</h3>
+      <p class="work-role mono">Acronis · Positioning &amp; launch strategy — full case study coming soon</p>
+      <p>Led positioning and competitive strategy for the XDR and Security Awareness Training launches, surpassing 100% of post-launch revenue targets for both. Full write-up on the launch approach coming soon.</p>
+    </div>
+  </div>
+
+  <div class="subsection-label">Speaking &amp; thought leadership</div>
+  <div class="speaking-list">
+    <div class="speaking-card">
+      <h4>Security, Compliance and AI in 2026: An Action Plan for MSPs and IT Leaders</h4>
+      <p class="speaking-role mono">Acronis · Webinar speaker</p>
+      <p>Joined Acronis security leaders for a practical conversation with MSPs and IT teams about how AI, security, and compliance expectations are changing, and what organizations should be preparing for next.</p>
+      <p><a href="https://youtu.be/W8UujXIjz6Y?t=1675" target="_blank" rel="noopener">Watch my segment →</a></p>
+    </div>
+    <div class="speaking-card">
+      <h4>Beyond Checkboxes: Mastering Compliance for MSP Growth &amp; Competitive Edge</h4>
+      <p class="speaking-role mono">Acronis · Webinar speaker</p>
+      <p>Spoke with MSPs about moving the compliance conversation away from checklists and toward business value, while previewing the Compliance Navigator ahead of launch.</p>
+      <p><a href="https://youtu.be/Sy8_RJc5vFk?t=3093" target="_blank" rel="noopener">Watch my segment →</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="block wrap" id="capabilities">
+  <div class="eyebrow">04 / Capability matrix</div>
+  <h2>What's in the toolkit</h2>
+  <p class="lede">Grouped by function: how I actually work, not an alphabetical skills list.</p>
+
+  <div class="matrix">
+    <div class="matrix-group">
+      <h3>Positioning &amp; GTM</h3>
+      <div class="chip-row">
+        <span class="chip">Positioning &amp; Messaging</span>
+        <span class="chip">Go-to-Market Strategy</span>
+        <span class="chip">Product Launches</span>
+        <span class="chip">Messaging Frameworks</span>
+        <span class="chip">Pricing &amp; Packaging</span>
+      </div>
+    </div>
+    <div class="matrix-group">
+      <h3>Customer &amp; market insight</h3>
+      <div class="chip-row">
+        <span class="chip">Voice of Customer</span>
+        <span class="chip">Customer Research</span>
+        <span class="chip">Buyer &amp; ICP Research</span>
+        <span class="chip">Market Research</span>
+        <span class="chip">Customer Segmentation</span>
+        <span class="chip">Win/Loss Analysis</span>
+      </div>
+    </div>
+    <div class="matrix-group">
+      <h3>Competitive strategy</h3>
+      <div class="chip-row">
+        <span class="chip">Competitive Intelligence</span>
+        <span class="chip">Battlecards &amp; Talk Tracks</span>
+        <span class="chip">Market Landscape Analysis</span>
+        <span class="chip">Analyst Relations</span>
+      </div>
+    </div>
+    <div class="matrix-group">
+      <h3>Enablement &amp; growth</h3>
+      <div class="chip-row">
+        <span class="chip">Sales Enablement</span>
+        <span class="chip">Demand Generation</span>
+        <span class="chip">Partner Marketing</span>
+        <span class="chip">Product Adoption</span>
+        <span class="chip">Sales Plays &amp; Customer Expansion</span>
+      </div>
+    </div>
+    <div class="matrix-group">
+      <h3>Domain experience</h3>
+      <div class="chip-row">
+        <span class="chip">B2B SaaS</span>
+        <span class="chip">Enterprise Software</span>
+        <span class="chip">Cybersecurity</span>
+        <span class="chip">CTEM</span>
+        <span class="chip">AI SecOps</span>
+        <span class="chip">Threat Detection &amp; Response</span>
+        <span class="chip">Compliance</span>
+        <span class="chip">MSP &amp; Channel</span>
+      </div>
+    </div>
+    <div class="matrix-group">
+      <h3>AI-assisted product marketing</h3>
+      <div class="chip-row">
+        <span class="chip">AI-assisted PMM Workflows</span>
+        <span class="chip">Rapid Prototyping</span>
+        <span class="chip">Proofs of Concept (POCs)</span>
+        <span class="chip">GTM Asset Delivery</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="engage">
+  <div class="wrap">
+    <div class="eyebrow">05 / Contact</div>
+    <h2>Get in touch</h2>
+    <p class="lede">I enjoy connecting with people who are building technical products and thinking about how to bring them to market.</p>
+    <div class="foot-links">
+      <a href="mailto:Umairahmed.marketing@gmail.com">Umairahmed.marketing@gmail.com</a>
+      
+      <a href="https://www.linkedin.com/in/umairmarketing/" target="_blank" rel="noopener">linkedin.com/in/umairmarketing</a>
+      
+    </div>
+    <div class="fine">Waterloo, ON, Canada</div>
+  </div>
+</footer>
+
+</body>
+</html>
+
